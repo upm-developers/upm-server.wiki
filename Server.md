@@ -6,8 +6,8 @@ Then the server connects to all the trusted server URLs in his list to commit th
 
 The communication between Server and Server as well as between Client and Server are very simple to save time:
 
---> <prefix> <the authentication ID> <command> <more arguments>
-<-- <error code> <answer>
+--> `<prefix> <the authentication ID> <command> <more arguments>`<br>
+<-- `<error code> <answer>`
 
 First the one who wants something sends the prefix, the ID, the command and more arguments if necessary.
 Then the remote servers sends an error code (hopefully '0') and the answer to the command.
